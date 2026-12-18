@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+env/
+.venv/
+build/
+out/
+*.spec
+*.onnx
+*.exe
+*.syin
+*.lrc
+*.srt
+*.mp3
+*.flac
+*.wav
